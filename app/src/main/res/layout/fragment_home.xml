@@ -15,6 +15,14 @@
         android:layout_height="1dp"
         android:contentDescription="@string/lock_layout_description" />
 
+    <!-- Dark gradient overlay over the wallpaper (drawable/overlay_gradient.xml) -->
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/overlay_gradient"
+        android:importantForAccessibility="no" />
+
     <!-- Home button for recents feature disabled -->
     <!-- Placeholder layout for showing recent apps
     <FrameLayout
@@ -39,7 +47,7 @@
             style="@style/TextDefault"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light"
+            android:fontFamily="?attr/mainFontFamily"
             android:format12Hour="h:mm"
             android:textSize="@dimen/time_size"
             tools:text="02:34" />
@@ -49,6 +57,7 @@
             style="@style/TextDefault"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:fontFamily="?attr/mainFontFamily"
             android:format12Hour="EEE, dd MMM"
             android:format24Hour="EEE, dd MMM"
             android:paddingHorizontal="3dp"
@@ -65,6 +74,7 @@
         android:layout_gravity="end"
         android:layout_marginHorizontal="10dp"
         android:layout_marginTop="72dp"
+        android:fontFamily="?attr/mainFontFamily"
         android:gravity="center"
         android:padding="10dp"
         android:textSize="@dimen/date_size"
@@ -72,16 +82,16 @@
         tools:text="2h 11m"
         tools:visibility="visible" />
 
-    <!-- Home apps-->
+    <!-- Home apps (moved to the bottom of the screen) -->
     <LinearLayout
         android:id="@+id/homeAppsLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:gravity="center_vertical"
+        android:gravity="bottom"
         android:orientation="vertical"
         android:paddingHorizontal="24dp"
         android:paddingTop="112dp"
-        android:paddingBottom="48dp">
+        android:paddingBottom="120dp">
 
         <TextView
             android:id="@+id/homeApp1"
@@ -190,7 +200,7 @@
         android:layout_marginStart="24dp"
         android:layout_marginEnd="8dp"
         android:layout_marginBottom="56dp"
-        android:text="@string/swipe_up_for_apps"
+        android:text=""
         android:visibility="gone"
         tools:visibility="visible" />
 

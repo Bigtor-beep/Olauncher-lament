@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark overlay: transparent at the top, darker toward the bottom.
+     To change strength, edit the first two hex digits of endColor:
+     00 = invisible, 80 = 50%, B3 = 70%, CC = 80%, FF = solid. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:centerColor="#0005060A"
+        android:centerY="0.45"
+        android:endColor="#B305060A"
+        android:startColor="#0005060A"
+        android:type="linear" />
+</shape>
